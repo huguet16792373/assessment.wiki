@@ -6,3 +6,5 @@
 
 [こちらのリンクから遊べます](https://huguet16792373.github.io/assessment/assessment/assessment.html)
 
+## 診断結果
+[こちら](Results)
